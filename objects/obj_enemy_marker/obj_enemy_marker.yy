@@ -27,7 +27,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"Sprite19",
+    "path":"sprites/Sprite19/Sprite19.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

@@ -349,6 +349,10 @@
         {
             "name": "inst_5A750115",
             "path": "rooms/NormalRoom3/NormalRoom3.yy"
+        },
+        {
+            "name": "inst_5946BA02",
+            "path": "rooms/NormalRoom3/NormalRoom3.yy"
         }
     ],
     "isDnd": false,
@@ -2688,6 +2692,33 @@
                     "scaleY": 3.0,
                     "x": 1700.0,
                     "y": 100.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_5946BA02",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_5946BA02",
+                    "objectId": {
+                        "name": "obj_enemy_marker",
+                        "path": "objects/obj_enemy_marker/obj_enemy_marker.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 1700.0,
+                    "y": 300.0
                 }
             ],
             "layers": [],

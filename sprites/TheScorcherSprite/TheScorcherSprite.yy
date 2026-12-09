@@ -23,7 +23,7 @@
   ],
   "name":"TheScorcherSprite",
   "nineSlice":null,
-  "origin":4,
+  "origin":7,
   "parent":{
     "name":"TheScorcher",
     "path":"folders/Entities/TheScorcher.yy",
@@ -76,7 +76,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":100,
-    "yorigin":100,
+    "yorigin":200,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

@@ -1,19 +1,9 @@
 randomize();
 
+
 var random_index = irandom(array_length(chunks.normal) - 1)
 var chunk = chunks.normal[random_index];
 
-if obj_player.burning and water_room_cooldown == 0 {
-	random_index = irandom(array_length(chunks.water) - 1)
-	chunk = chunks.water[random_index];
-	water_room_cooldown = 5
-}
-else
-if lurker_spawned && rooms_since_lurker_spawn >= 4 {
-	random_index = irandom(array_length(chunks.locker) - 1)
-	chunk = chunks.locker[random_index];
-}
-else
 if (array_length(ROOM_GEN_HISTORY) % 50 == 0 or array_length(ROOM_GEN_HISTORY) == 5) {
     chunk = chunks.special[0];
 
@@ -25,6 +15,15 @@ if (array_length(ROOM_GEN_HISTORY) % 50 == 0 or array_length(ROOM_GEN_HISTORY) =
     with (TheScorcherObject) {
         instance_destroy();
     }
+}
+else if obj_player.burning and water_room_cooldown == 0 {
+	random_index = irandom(array_length(chunks.water) - 1)
+	chunk = chunks.water[random_index];
+	water_room_cooldown = 5
+}
+else if lurker_spawned && rooms_since_lurker_spawn >= 4 {
+	random_index = irandom(array_length(chunks.locker) - 1)
+	chunk = chunks.locker[random_index];
 }
 
 show_debug_message(chunk.name)
@@ -240,6 +239,19 @@ room_data = {
 
 array_push(ROOM_GEN_HISTORY, room_data);
 
+
+// Despawn far away enemies
+with (TheLurkerObj) {
+	if (point_distance(self.x, self.y, obj_player.x, obj_player.y) > 5000) {
+        instance_destroy();
+    }
+}
+
+with (TheScorcherObject) {
+    if (point_distance(self.x, self.y, obj_player.x, obj_player.y) > 5000) {
+        instance_destroy();
+    }
+}
 
 // ---------------------------------------------------------
 // DELETE OLD ROOMS

@@ -310,6 +310,12 @@ obj_room_manager.chunks =  {
       y: 400.0,
       rotation: 0.0,
     },
+    {
+      object: obj_enemy_marker,
+      x: 1300.0,
+      y: 600.0,
+      rotation: 0.0,
+    },
    ]
    },
 
@@ -716,6 +722,12 @@ obj_room_manager.chunks =  {
       object: obj_exit_marker,
       x: 1300.0,
       y: 600.0,
+      rotation: 0.0,
+    },
+    {
+      object: obj_enemy_marker,
+      x: 1300.0,
+      y: 800.0,
       rotation: 0.0,
     },
     {
@@ -1264,6 +1276,12 @@ obj_room_manager.chunks =  {
       y: 100.0,
       rotation: 0.0,
     },
+    {
+      object: obj_enemy_marker,
+      x: 1700.0,
+      y: 300.0,
+      rotation: 0.0,
+    },
    ]
    },
 
@@ -1562,6 +1580,12 @@ obj_room_manager.chunks =  {
       object: obj_exit_marker,
       x: 1300.0,
       y: 400.0,
+      rotation: 0.0,
+    },
+    {
+      object: obj_enemy_marker,
+      x: 1300.0,
+      y: 600.0,
       rotation: 0.0,
     },
    ]
@@ -2012,6 +2036,12 @@ obj_room_manager.chunks =  {
       object: obj_exit_marker,
       x: 1300.0,
       y: 1000.0,
+      rotation: 0.0,
+    },
+    {
+      object: obj_enemy_marker,
+      x: 1300.0,
+      y: 1200.0,
       rotation: 0.0,
     },
    ]
@@ -2890,11 +2920,17 @@ obj_room_manager.chunks =  {
       y: 300.0,
       rotation: 0.0,
     },
+    {
+      object: obj_enemy_marker,
+      x: 2100.0,
+      y: 500.0,
+      rotation: 0.0,
+    },
    ]
    },
 
-
 ],
+
  water: [
   {
     name: WaterRoom1,
@@ -3316,8 +3352,8 @@ obj_room_manager.chunks =  {
    ]
    },
 
-
 ],
+
  locker: [
   {
     name: LockerRoom1,
@@ -3530,6 +3566,12 @@ obj_room_manager.chunks =  {
       object: obj_slope4,
       x: 1200.0,
       y: 100.0,
+      rotation: 0.0,
+    },
+    {
+      object: obj_enemy_marker,
+      x: 1300.0,
+      y: 500.0,
       rotation: 0.0,
     },
     {
@@ -3914,6 +3956,12 @@ obj_room_manager.chunks =  {
       object: obj_exit_marker,
       x: 1300.0,
       y: 300.0,
+      rotation: 0.0,
+    },
+    {
+      object: obj_enemy_marker,
+      x: 1300.0,
+      y: 500.0,
       rotation: 0.0,
     },
    ]
@@ -4565,6 +4613,12 @@ obj_room_manager.chunks =  {
       rotation: 0.0,
     },
     {
+      object: obj_enemy_marker,
+      x: 1500.0,
+      y: 1200.0,
+      rotation: 0.0,
+    },
+    {
       object: obj_entrance_marker,
       x: 0.0,
       y: 300.0,
@@ -4597,8 +4651,8 @@ obj_room_manager.chunks =  {
    ]
    },
 
-
 ],
+
  special: [
   {
     name: SafeRoom,
@@ -4923,7 +4977,6 @@ obj_room_manager.chunks =  {
     },
    ]
    }
-
 
 ]
 }

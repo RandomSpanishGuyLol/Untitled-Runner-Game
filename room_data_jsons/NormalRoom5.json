@@ -301,6 +301,10 @@
         {
             "name": "inst_C90E611",
             "path": "rooms/NormalRoom5/NormalRoom5.yy"
+        },
+        {
+            "name": "inst_119C9700",
+            "path": "rooms/NormalRoom5/NormalRoom5.yy"
         }
     ],
     "isDnd": false,
@@ -2316,6 +2320,33 @@
                     "scaleY": 3.0,
                     "x": 1300.0,
                     "y": 1000.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_119C9700",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_119C9700",
+                    "objectId": {
+                        "name": "obj_enemy_marker",
+                        "path": "objects/obj_enemy_marker/obj_enemy_marker.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 1300.0,
+                    "y": 1200.0
                 }
             ],
             "layers": [],

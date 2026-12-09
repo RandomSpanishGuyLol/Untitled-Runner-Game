@@ -46,7 +46,7 @@ for f in os.listdir(rooms_root):
 
     raw_room_data[f] = data
 
-output = "function scr_room_data() {\nglobal.chunks =  {"
+output = "function scr_room_data() {\nobj_room_manager.chunks =  {"
 
 def add_rooms(out, room_keyword, room_type, is_last=False):
     out += f"\n {room_type}: [\n"
@@ -76,9 +76,9 @@ def add_rooms(out, room_keyword, room_type, is_last=False):
             out += "   }\n\n"
         else:
             out += "   },\n\n"
-    out += "\n]"
+    out += "]"
     if not is_last: 
-        out += ","
+        out += ",\n"
     return out
 
 normal_rooms = {room_name: raw_room_data[room_name] for room_name in raw_room_data.keys() if room_name.startswith("NormalRoom")}

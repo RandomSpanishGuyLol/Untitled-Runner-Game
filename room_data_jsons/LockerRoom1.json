@@ -147,6 +147,10 @@
             "path": "rooms/LockerRoom1/LockerRoom1.yy"
         },
         {
+            "name": "inst_1C7857DB",
+            "path": "rooms/LockerRoom1/LockerRoom1.yy"
+        },
+        {
             "name": "inst_377F697D",
             "path": "rooms/LockerRoom1/LockerRoom1.yy"
         },
@@ -1119,6 +1123,33 @@
                     "scaleY": 1.0,
                     "x": 1200.0,
                     "y": 100.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_1C7857DB",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_1C7857DB",
+                    "objectId": {
+                        "name": "obj_enemy_marker",
+                        "path": "objects/obj_enemy_marker/obj_enemy_marker.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 1300.0,
+                    "y": 500.0
                 },
                 {
                     "$GMRInstance": "v4",
