@@ -4,6 +4,18 @@ randomize();
 var random_index = irandom(array_length(chunks.normal) - 1)
 var chunk = chunks.normal[random_index];
 
+var lurker_spawned = false
+var already_spawned_enemy = false;
+
+with (TheLurkerObj) {
+	other.lurker_spawned = true
+	already_spawned_enemy = true;
+}
+
+with (TheScorcherObject) {
+    already_spawned_enemy = true;
+}
+
 if (array_length(ROOM_GEN_HISTORY) % 50 == 0 or array_length(ROOM_GEN_HISTORY) == 5) {
     chunk = chunks.special[0];
 
@@ -15,6 +27,7 @@ if (array_length(ROOM_GEN_HISTORY) % 50 == 0 or array_length(ROOM_GEN_HISTORY) =
     with (TheScorcherObject) {
         instance_destroy();
     }
+	already_spawned_enemy = true
 }
 else if obj_player.burning and water_room_cooldown == 0 {
 	random_index = irandom(array_length(chunks.water) - 1)
@@ -127,26 +140,16 @@ for (var i = 0; i < array_length(shape); i++) {
     // ENEMY
     // ---------------------------------------------------------
     else if (obj == obj_enemy_marker) {
-        var already_spawned_enemy = false;
-
-        with (TheScorcherObject) {
-            already_spawned_enemy = true;
-        }
-
-        with (TheLurkerObj) {
-            already_spawned_enemy = true;
-        }
-
         if (!already_spawned_enemy) {
             randomize();
 
             var enemy_i = random(100);
 
-            show_debug_message("Spawned enemy");
-            show_debug_message(enemy_i);
-
+            
             if (enemy_i <= 50) {
                 obj = TheScorcherObject;
+				show_debug_message("Spawned enemy");
+
             }
             else {
                 obj = -1;
@@ -190,7 +193,9 @@ generated_room_width = max_x + 100;
 // SPAWN LURKER
 // ---------------------------------------------------------
 
-if (array_length(ROOM_GEN_HISTORY) > 2) {
+show_debug_message(already_spawned_enemy)
+
+if (array_length(ROOM_GEN_HISTORY) > 2 && not already_spawned_enemy) {
     randomize();
 
     var enemy_i = random(100);
@@ -210,7 +215,6 @@ if (array_length(ROOM_GEN_HISTORY) > 2) {
 
         show_debug_message("it is coming.... viene");
 		
-		lurker_spawned = true
 		rooms_since_lurker_spawn = 0
     }
 }
@@ -219,9 +223,7 @@ if water_room_cooldown > 0 {
 	water_room_cooldown -= 1
 }
 
-if lurker_spawned {
-	rooms_since_lurker_spawn += 1
-}
+rooms_since_lurker_spawn += 1
 
 // ---------------------------------------------------------
 // SAVE ROOM DATA
@@ -242,7 +244,7 @@ array_push(ROOM_GEN_HISTORY, room_data);
 
 // Despawn far away enemies
 with (TheLurkerObj) {
-	if (point_distance(self.x, self.y, obj_player.x, obj_player.y) > 5000) {
+	if (point_distance(self.x, self.y, obj_player.x, obj_player.y) > 10000) {
         instance_destroy();
     }
 }
@@ -257,12 +259,12 @@ with (TheScorcherObject) {
 // DELETE OLD ROOMS
 // ---------------------------------------------------------
 
-//if (array_length(ROOM_GEN_HISTORY) > 5) {
-//    var earliest_room = ROOM_GEN_HISTORY[0];
+if (array_length(ROOM_GEN_HISTORY) > 5) {
+    var earliest_room = ROOM_GEN_HISTORY[array_length(ROOM_GEN_HISTORY) - 6];
 
-//    for (var b = 0; b < array_length(earliest_room.chunk_blocks); b++) {
-//        with (earliest_room.chunk_blocks[b]) {
-//            instance_destroy();
-//        }
-//    }
-//}
+    for (var b = 0; b < array_length(earliest_room.chunk_blocks); b++) {
+        with (earliest_room.chunk_blocks[b]) {
+            instance_destroy();
+        }
+    }
+}
