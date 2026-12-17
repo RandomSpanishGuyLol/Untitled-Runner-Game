@@ -21,8 +21,11 @@ else if moveDir < 0 {
 	sprite_index = TheLurkerSprLeft
 }
 
-x += moveDir * 15
+x += moveDir * 12
 y = obj_player.y * 0.1 + y * 0.9
+
+obj_darkness.x = x
+obj_darkness.y = y
 
 // Check if gotcha
 
@@ -39,8 +42,8 @@ if (obj_player.x <= x and !obj_player.is_in_locker) {
 }
 
 
-// If the player falls off the bottom, jump back to the start (for testing)
-if (y > 5000) { //
+// If the entity falls off the bottom, jump back to the start (for testing)
+if (y > 50000) { //
     instance_destroy()
 }
 

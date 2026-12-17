@@ -25,7 +25,9 @@ if (array_length(ROOM_GEN_HISTORY) % 50 == 0 or array_length(ROOM_GEN_HISTORY) =
     }
 
     with (TheScorcherObject) {
-        instance_destroy();
+		if !self.gotcha {
+			instance_destroy();
+		}
     }
 	already_spawned_enemy = true
 }
@@ -245,12 +247,14 @@ array_push(ROOM_GEN_HISTORY, room_data);
 // Despawn far away enemies
 with (TheLurkerObj) {
 	if (point_distance(self.x, self.y, obj_player.x, obj_player.y) > 10000) {
+		show_debug_message("Despawned lurker");
         instance_destroy();
     }
 }
 
 with (TheScorcherObject) {
-    if (point_distance(self.x, self.y, obj_player.x, obj_player.y) > 5000) {
+    if (point_distance(self.x, self.y, obj_player.x, obj_player.y) > 10000) {
+		show_debug_message("Despawned scorcher");
         instance_destroy();
     }
 }
