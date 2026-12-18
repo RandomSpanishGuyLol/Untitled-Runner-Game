@@ -5,10 +5,10 @@ var random_index = irandom(array_length(chunks.normal) - 1)
 var chunk = chunks.normal[random_index];
 
 var lurker_spawned = false
-var already_spawned_enemy = false;
+already_spawned_enemy = false;
 
 with (TheLurkerObj) {
-	other.lurker_spawned = true
+	lurker_spawned = true
 	already_spawned_enemy = true;
 }
 
@@ -195,9 +195,7 @@ generated_room_width = max_x + 100;
 // SPAWN LURKER
 // ---------------------------------------------------------
 
-show_debug_message(already_spawned_enemy)
-
-if (array_length(ROOM_GEN_HISTORY) > 2 && not already_spawned_enemy) {
+if (array_length(ROOM_GEN_HISTORY) > 2 && !already_spawned_enemy) {
     randomize();
 
     var enemy_i = random(100);
