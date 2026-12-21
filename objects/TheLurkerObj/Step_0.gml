@@ -21,6 +21,10 @@ else if moveDir < 0 {
 	sprite_index = TheLurkerSprLeft
 }
 
+if obj_player.is_in_locker {
+	moveDir *= 2
+}
+
 x += moveDir * 12
 y = obj_player.y * 0.1 + y * 0.9
 

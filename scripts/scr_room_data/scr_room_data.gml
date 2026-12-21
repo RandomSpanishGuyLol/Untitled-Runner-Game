@@ -1302,55 +1302,13 @@ obj_room_manager.chunks =  {
     },
     {
       object: obj_block2,
-      x: 297.0,
-      y: 900.0,
-      rotation: 0.0,
-    },
-    {
-      object: obj_block2,
-      x: 397.0,
-      y: 900.0,
-      rotation: 0.0,
-    },
-    {
-      object: obj_block2,
-      x: 497.0,
+      x: 300.0,
       y: 900.0,
       rotation: 0.0,
     },
     {
       object: obj_block2,
       x: 1100.0,
-      y: 900.0,
-      rotation: 0.0,
-    },
-    {
-      object: obj_block2,
-      x: 1000.0,
-      y: 900.0,
-      rotation: 0.0,
-    },
-    {
-      object: obj_block2,
-      x: 900.0,
-      y: 900.0,
-      rotation: 0.0,
-    },
-    {
-      object: obj_block2,
-      x: 800.0,
-      y: 900.0,
-      rotation: 0.0,
-    },
-    {
-      object: obj_block2,
-      x: 700.0,
-      y: 900.0,
-      rotation: 0.0,
-    },
-    {
-      object: obj_block2,
-      x: 600.0,
       y: 900.0,
       rotation: 0.0,
     },
@@ -4923,8 +4881,8 @@ obj_room_manager.chunks =  {
     },
     {
       object: obj_door_trigger,
-      x: 100.0,
-      y: 600.0,
+      x: 1500.0,
+      y: 700.0,
       rotation: 0.0,
     },
     {
