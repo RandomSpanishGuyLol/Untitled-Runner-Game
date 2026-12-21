@@ -6,16 +6,23 @@ if (timer_is_running) {
 }
 
 if game_over_timer != -1 {
-	var explosion = instance_create_layer(obj_player.x, obj_player.y, "Instances", obj_gameoverexplosion)
-	explosion.depth = 2
-	
-	audio_play_sound(dragon_studio_loud_explosion_425457, 2, false, 0.1)
+	if (explosion) {
+		explosion.x = obj_player.x
+		explosion.y = obj_player.y
+	}
 }
 
 if remaining_time <= 0 and timer_is_running {
 	timer_is_running = false
 	game_over_timer = 32
 	audio_play_sound(dragon_studio_loud_explosion_425457, 2, false, 0.2)
+	
+	explosion = instance_create_layer(obj_player.x, obj_player.y, "Instances", obj_gameoverexplosion)
+	explosion.depth = 2
+	
+	audio_play_sound(dragon_studio_loud_explosion_425457, 2, false, 0.1)
+	
+	
 }
 
 if game_over_timer > 0 {
