@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"SlopeSpriteTest1",
-    "path":"sprites/SlopeSpriteTest1/SlopeSpriteTest1.yy",
+    "name":"spr_newslope1",
+    "path":"sprites/spr_newslope1/spr_newslope1.yy",
   },
   "spriteMaskId":null,
   "visible":true,

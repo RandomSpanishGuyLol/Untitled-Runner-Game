@@ -21,8 +21,11 @@ else if moveDir < 0 {
 	sprite_index = TheLurkerSprLeft
 }
 
-x += moveDir * 15
+x += moveDir * 12
 y = obj_player.y * 0.1 + y * 0.9
+
+obj_darkness.x = x
+obj_darkness.y = y
 
 // Check if gotcha
 
@@ -39,11 +42,19 @@ if (obj_player.x <= x and !obj_player.is_in_locker) {
 }
 
 
-// If the player falls off the bottom, jump back to the start (for testing)
-if (y > 5000) { //
+// If the entity falls off the bottom, jump back to the start (for testing)
+if (y > 50000) { //
     instance_destroy()
 }
 
 if (point_distance(obj_player.x, obj_player.y, x, y) > 60 * 100) {
+	instance_destroy()
+}
+
+if (x - obj_player.x > 15 * 100 && obj_player.is_in_locker) {
+	camera = view_camera[0]
+	var cur_x = camera_get_view_x(camera);
+	var cur_y = camera_get_view_y(camera);
+	instance_create_layer(cur_x, cur_y, "VisualEffects", obj_darkscreen)
 	instance_destroy()
 }
