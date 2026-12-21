@@ -1,47 +1,68 @@
 randomize();
 
-
-var random_index = irandom(array_length(chunks.normal) - 1)
-var chunk = chunks.normal[random_index];
-
-var lurker_spawned = false
+lurker_spawned = false
 already_spawned_enemy = false;
 
 with (TheLurkerObj) {
-	lurker_spawned = true
-	already_spawned_enemy = true;
+	other.lurker_spawned = true
+	other.already_spawned_enemy = true;
 }
 
 with (TheScorcherObject) {
-    already_spawned_enemy = true;
+	other.already_spawned_enemy = true;
 }
 
-if (array_length(ROOM_GEN_HISTORY) % 50 == 0 or array_length(ROOM_GEN_HISTORY) == 5) {
-    chunk = chunks.special[0];
+chunk = noone
+can_spawn_lurker = true
 
-    // Massacre all the enemies
-    with (TheLurkerObj) {
-        instance_destroy();
-    }
+while (true) {
+	var random_index = irandom(array_length(chunks.normal) - 1)
+	chunk = chunks.normal[random_index];
 
-    with (TheScorcherObject) {
-		if !self.gotcha {
-			instance_destroy();
+	if (array_length(ROOM_GEN_HISTORY) % 50 == 0 or array_length(ROOM_GEN_HISTORY) == 99999) {
+	    chunk = chunks.special[0];
+
+	    // Massacre all the enemies
+	    with (TheLurkerObj) {
+	        instance_destroy();
+	    }
+
+	    with (TheScorcherObject) {
+			if !self.gotcha {
+				instance_destroy();
+			}
+	    }
+		can_spawn_lurker = false
+	}
+	else if obj_player.burning and water_room_cooldown == 0 {
+		random_index = irandom(array_length(chunks.water) - 1)
+		chunk = chunks.water[random_index];
+		water_room_cooldown = 5
+	}
+	else if lurker_spawned && rooms_since_lurker_spawn >= 4 {
+		random_index = irandom(array_length(chunks.locker) - 1)
+		chunk = chunks.locker[random_index];
+	}
+	
+	if (chunk) {
+		is_lurker_excluded_room = array_contains([NormalRoom3, NormalRoom6], chunk.name)
+		
+		if lurker_spawned and is_lurker_excluded_room {
+			continue
 		}
-    }
-	already_spawned_enemy = true
-}
-else if obj_player.burning and water_room_cooldown == 0 {
-	random_index = irandom(array_length(chunks.water) - 1)
-	chunk = chunks.water[random_index];
-	water_room_cooldown = 5
-}
-else if lurker_spawned && rooms_since_lurker_spawn >= 4 {
-	random_index = irandom(array_length(chunks.locker) - 1)
-	chunk = chunks.locker[random_index];
+		
+		if chunk != last_generated_chunk {
+			if is_lurker_excluded_room {
+				can_spawn_lurker = false
+			}
+			break
+		}
+	}
 }
 
 show_debug_message(chunk.name)
+
+last_generated_chunk = chunk
 
 var shape = chunk.shape;
 
@@ -195,12 +216,12 @@ generated_room_width = max_x + 100;
 // SPAWN LURKER
 // ---------------------------------------------------------
 
-if (array_length(ROOM_GEN_HISTORY) > 2 && !already_spawned_enemy) {
+if (array_length(ROOM_GEN_HISTORY) > 2 && !already_spawned_enemy and can_spawn_lurker) {
     randomize();
 
     var enemy_i = random(100);
 
-    if (enemy_i < 50) {
+    if (enemy_i < 25) {
         previous_room = ROOM_GEN_HISTORY[array_length(ROOM_GEN_HISTORY) - 2];
 
         var xx = previous_room.entrance_pos[0];

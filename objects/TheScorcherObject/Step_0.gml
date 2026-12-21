@@ -114,7 +114,7 @@ if !gotcha {
 	    instance_destroy()
 	}
 
-	if point_distance(obj_player.x, obj_player.y, x, y) <= 100 and !obj_player.burning {
+	if point_distance(obj_player.x, obj_player.y, x, y) <= 50 and !obj_player.burning {
 		gotcha = true
 		obj_player.burning = true
 		sprite_index = TheScorcherSpriteFlame

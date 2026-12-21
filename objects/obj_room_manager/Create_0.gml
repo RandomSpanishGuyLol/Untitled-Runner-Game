@@ -9,3 +9,4 @@ lurker_spawned = false
 rooms_since_lurker_spawn = 0
 
 water_room_cooldown = 0
+last_generated_chunk = noone
