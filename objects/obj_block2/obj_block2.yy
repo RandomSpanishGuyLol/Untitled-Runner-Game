@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"BlockSpriteTest2",
-    "path":"sprites/BlockSpriteTest2/BlockSpriteTest2.yy",
+    "name":"spr_newblock",
+    "path":"sprites/spr_newblock/spr_newblock.yy",
   },
   "spriteMaskId":null,
   "visible":true,
