@@ -220,7 +220,7 @@ generated_room_width = max_x + 100;
 
 show_debug_message("Can spawn lurker: " + string(can_spawn_lurker))
 
-if (array_length(ROOM_GEN_HISTORY) > 2 and !already_spawned_enemy and can_spawn_lurker) {
+if (array_length(ROOM_GEN_HISTORY) > 2 and !already_spawned_enemy and can_spawn_lurker and obj_timemanager.timer_is_running) {
     randomize();
 
     var enemy_i = random(100);

@@ -1446,9 +1446,9 @@
                     "resourceVersion": "2.0",
                     "rotation": 0.0,
                     "scaleX": 1.0,
-                    "scaleY": 0.6666667,
-                    "x": 1500.0,
-                    "y": 700.0
+                    "scaleY": 1.0,
+                    "x": 100.0,
+                    "y": 600.0
                 },
                 {
                     "$GMRInstance": "v4",

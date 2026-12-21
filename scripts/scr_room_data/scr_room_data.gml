@@ -312,7 +312,7 @@ obj_room_manager.chunks =  {
     },
     {
       object: obj_enemy_marker,
-      x: 1300.0,
+      x: 1200.0,
       y: 600.0,
       rotation: 0.0,
     },
@@ -1544,6 +1544,48 @@ obj_room_manager.chunks =  {
       object: obj_enemy_marker,
       x: 1300.0,
       y: 600.0,
+      rotation: 0.0,
+    },
+    {
+      object: obj_block2,
+      x: 400.0,
+      y: 900.0,
+      rotation: 0.0,
+    },
+    {
+      object: obj_block2,
+      x: 500.0,
+      y: 900.0,
+      rotation: 0.0,
+    },
+    {
+      object: obj_block2,
+      x: 600.0,
+      y: 900.0,
+      rotation: 0.0,
+    },
+    {
+      object: obj_block2,
+      x: 700.0,
+      y: 900.0,
+      rotation: 0.0,
+    },
+    {
+      object: obj_block2,
+      x: 800.0,
+      y: 900.0,
+      rotation: 0.0,
+    },
+    {
+      object: obj_block2,
+      x: 900.0,
+      y: 900.0,
+      rotation: 0.0,
+    },
+    {
+      object: obj_block2,
+      x: 1000.0,
+      y: 900.0,
       rotation: 0.0,
     },
    ]
@@ -4881,8 +4923,8 @@ obj_room_manager.chunks =  {
     },
     {
       object: obj_door_trigger,
-      x: 1500.0,
-      y: 700.0,
+      x: 100.0,
+      y: 600.0,
       rotation: 0.0,
     },
     {

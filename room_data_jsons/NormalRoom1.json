@@ -1604,7 +1604,7 @@
                     "resourceVersion": "2.0",
                     "rotation": 0.0,
                     "scaleX": 1.0,
-                    "scaleY": 3.0,
+                    "scaleY": 1.0,
                     "x": 1300.0,
                     "y": 400.0
                 },
@@ -1632,7 +1632,7 @@
                     "rotation": 0.0,
                     "scaleX": 1.0,
                     "scaleY": 1.0,
-                    "x": 1300.0,
+                    "x": 1200.0,
                     "y": 600.0
                 }
             ],
