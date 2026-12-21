@@ -10,9 +10,9 @@ function AllCollisionCheck(cx, cy) {
 	return false
 }
 
-rightKey = keyboard_check(vk_right);
-leftKey = keyboard_check(vk_left);
-jumpKeyPressed = keyboard_check_pressed(vk_space)
+rightKey = keyboard_check(vk_right) or keyboard_check(ord("D"));
+leftKey = keyboard_check(vk_left) or keyboard_check(ord("A"));
+jumpKeyPressed = keyboard_check_pressed(vk_space) or keyboard_check(ord("W"));
 shiftPressed = 1 + keyboard_check(vk_shift) * 1.5;
 
 moveDir = rightKey - leftKey
