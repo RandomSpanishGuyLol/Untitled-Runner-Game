@@ -16,8 +16,8 @@ chunk = noone
 can_spawn_lurker = true
 
 while (true) {
-	var random_index = irandom(array_length(chunks.locker) - 1)
-	chunk = chunks.locker[random_index];
+	var random_index = irandom(array_length(chunks.normal) - 1)
+	chunk = chunks.normal[random_index];
 
 	if (array_length(ROOM_GEN_HISTORY) % 50 == 0 or array_length(ROOM_GEN_HISTORY) == 5) {
 	    chunk = chunks.special[0]
