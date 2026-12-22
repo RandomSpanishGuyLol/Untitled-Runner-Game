@@ -3596,7 +3596,7 @@ obj_room_manager.chunks =  {
    },
 
   {
-    name: LockerRoom2,
+    name: LockerRoom5,
    shape: [
     {
       object: obj_block2,
