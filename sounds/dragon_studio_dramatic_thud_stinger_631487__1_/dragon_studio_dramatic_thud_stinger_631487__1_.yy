@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"dragon_studio_dramatic_thud_stinger_631487__1_",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":4.0489798,
+  "exportDir":"",
+  "name":"dragon_studio_dramatic_thud_stinger_631487__1_",
+  "parent":{
+    "name":"Sound",
+    "path":"folders/Sound.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"dragon_studio_dramatic_thud_stinger_631487__1_.mp3",
+  "volume":1.0,
+}

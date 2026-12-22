@@ -60,5 +60,6 @@ if (x - obj_player.x > 15 * 100 && obj_player.is_in_locker) {
 	var cur_x = camera_get_view_x(camera);
 	var cur_y = camera_get_view_y(camera);
 	instance_create_layer(cur_x, cur_y, "VisualEffects", obj_darkscreen)
+	audio_play_sound(dragon_studio_dramatic_thud_stinger_631487__1_, 2, false)
 	instance_destroy()
 }
