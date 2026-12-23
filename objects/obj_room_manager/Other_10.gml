@@ -19,7 +19,7 @@ while (true) {
 	var random_index = irandom(array_length(chunks.normal) - 1)
 	chunk = chunks.normal[random_index];
 
-	if (array_length(ROOM_GEN_HISTORY) % 50 == 0 or array_length(ROOM_GEN_HISTORY) == 5) {
+	if (array_length(ROOM_GEN_HISTORY) % 50 == 0 or array_length(ROOM_GEN_HISTORY) == 99999) {
 	    chunk = chunks.special[0]
 
 	    // Massacre all the enemies
@@ -213,6 +213,22 @@ for (var i = 0; i < array_length(shape); i++) {
 // Room width
 generated_room_width = max_x + 100;
 
+// ---------------------------------------------------------
+// SAVE ROOM DATA
+// ---------------------------------------------------------
+
+room_data = {
+    id: array_length(ROOM_GEN_HISTORY),
+    name: chunk.name,
+    chunk_blocks: chunk_blocks,
+    end_x: last_room_end_x,
+    width: generated_room_width,
+    exit_y: new_exit_y,
+    entrance_pos: entrance_pos
+};
+
+array_push(ROOM_GEN_HISTORY, room_data);
+
 
 // ---------------------------------------------------------
 // SPAWN LURKER
@@ -220,12 +236,17 @@ generated_room_width = max_x + 100;
 
 show_debug_message("Can spawn lurker: " + string(can_spawn_lurker))
 
-if (array_length(ROOM_GEN_HISTORY) > 2 and !already_spawned_enemy and can_spawn_lurker and obj_timemanager.timer_is_running) {
+var room_player_is_in = ROOM_GEN_HISTORY[player_room_index+1]
+var players_room_is_loopy = array_contains([NormalRoom3, NormalRoom6], room_player_is_in.name)
+	
+show_debug_message("Players room is loopy: " + string(players_room_is_loopy) + " " + string(room_player_is_in.name))
+
+if (array_length(ROOM_GEN_HISTORY) > 3 and !already_spawned_enemy and can_spawn_lurker and obj_timemanager.timer_is_running) {
     randomize();
 
     var enemy_i = random(100);
 
-    if (enemy_i < 25) {
+    if (enemy_i < 25 and !players_room_is_loopy) {
         previous_room = ROOM_GEN_HISTORY[array_length(ROOM_GEN_HISTORY) - 2];
 
         var xx = previous_room.entrance_pos[0];
@@ -250,22 +271,6 @@ if water_room_cooldown > 0 {
 }
 
 rooms_since_lurker_spawn += 1
-
-// ---------------------------------------------------------
-// SAVE ROOM DATA
-// ---------------------------------------------------------
-
-room_data = {
-    id: array_length(ROOM_GEN_HISTORY),
-    name: chunk.name,
-    chunk_blocks: chunk_blocks,
-    end_x: last_room_end_x,
-    width: generated_room_width,
-    exit_y: new_exit_y,
-    entrance_pos: entrance_pos
-};
-
-array_push(ROOM_GEN_HISTORY, room_data);
 
 
 // Despawn far away enemies

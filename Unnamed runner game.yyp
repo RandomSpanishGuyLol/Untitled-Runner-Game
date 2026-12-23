@@ -45,6 +45,7 @@
     {"id":{"name":"obj_backbutton","path":"objects/obj_backbutton/obj_backbutton.yy",},},
     {"id":{"name":"obj_block1","path":"objects/obj_block1/obj_block1.yy",},},
     {"id":{"name":"obj_block2","path":"objects/obj_block2/obj_block2.yy",},},
+    {"id":{"name":"obj_camera_manager_menu","path":"objects/obj_camera_manager_menu/obj_camera_manager_menu.yy",},},
     {"id":{"name":"obj_camera_manager","path":"objects/obj_camera_manager/obj_camera_manager.yy",},},
     {"id":{"name":"obj_creditsbutton","path":"objects/obj_creditsbutton/obj_creditsbutton.yy",},},
     {"id":{"name":"obj_darkness","path":"objects/obj_darkness/obj_darkness.yy",},},
