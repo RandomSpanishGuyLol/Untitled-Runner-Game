@@ -199,6 +199,8 @@ for (var i = 0; i < array_length(shape); i++) {
         );
 		
 		new_inst.image_angle = data.rotation
+		new_inst.image_xscale = data.scaleX
+		new_inst.image_yscale = data.scaleY
 
         array_push(chunk_blocks, new_inst);
     }
