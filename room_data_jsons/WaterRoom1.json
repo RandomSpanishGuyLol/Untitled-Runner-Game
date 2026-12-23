@@ -7,54 +7,6 @@
     "inheritLayers": false,
     "instanceCreationOrder": [
         {
-            "name": "inst_115BE083",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_69DFDEAF",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_1481235C",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_13C2F085",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_4A6AE841",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_2ACA101",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_78E86C85",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_2E1307C7",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_18C4E475",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_2E25E73B",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_3043C2C4",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_4AA18113",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
             "name": "inst_5D5CB875",
             "path": "rooms/WaterRoom1/WaterRoom1.yy"
         },
@@ -119,18 +71,6 @@
             "path": "rooms/WaterRoom1/WaterRoom1.yy"
         },
         {
-            "name": "inst_74A333A6",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_84E67DB",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_17A16265",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
             "name": "inst_6BD43695",
             "path": "rooms/WaterRoom1/WaterRoom1.yy"
         },
@@ -139,19 +79,7 @@
             "path": "rooms/WaterRoom1/WaterRoom1.yy"
         },
         {
-            "name": "inst_31901123",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
             "name": "inst_2495A04",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_4DD7667F",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_7ADC4C8C",
             "path": "rooms/WaterRoom1/WaterRoom1.yy"
         },
         {
@@ -171,18 +99,6 @@
             "path": "rooms/WaterRoom1/WaterRoom1.yy"
         },
         {
-            "name": "inst_42AF936B",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_6EB4853C",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_46A94F8",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
             "name": "inst_4C882032",
             "path": "rooms/WaterRoom1/WaterRoom1.yy"
         },
@@ -192,34 +108,6 @@
         },
         {
             "name": "inst_33675134",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_7AAF6862",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_21260EB5",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_8AA8C5E",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_5D415A1D",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_580D31FB",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_7450B5E7",
-            "path": "rooms/WaterRoom1/WaterRoom1.yy"
-        },
-        {
-            "name": "inst_4A33ED80",
             "path": "rooms/WaterRoom1/WaterRoom1.yy"
         },
         {
@@ -280,6 +168,118 @@
         },
         {
             "name": "inst_7F5574E1",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_7ADC4C8C",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_7450B5E7",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_4A33ED80",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_4DD7667F",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_7AAF6862",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_21260EB5",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_8AA8C5E",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_42AF936B",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_115BE083",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_31901123",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_6EB4853C",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_46A94F8",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_5D415A1D",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_580D31FB",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_69DFDEAF",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_1481235C",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_13C2F085",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_4A6AE841",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_2ACA101",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_78E86C85",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_2E1307C7",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_18C4E475",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_2E25E73B",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_3043C2C4",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_4AA18113",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_74A333A6",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_84E67DB",
+            "path": "rooms/WaterRoom1/WaterRoom1.yy"
+        },
+        {
+            "name": "inst_17A16265",
             "path": "rooms/WaterRoom1/WaterRoom1.yy"
         }
     ],
@@ -404,7 +404,7 @@
                     "rotation": 0.0,
                     "scaleX": 1.0,
                     "scaleY": 1.0,
-                    "x": 497.0,
+                    "x": 500.0,
                     "y": 700.0
                 },
                 {

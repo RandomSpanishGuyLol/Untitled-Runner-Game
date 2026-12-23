@@ -8,7 +8,7 @@ if gotcha {
 }
 
 if dead {
-	if deadTimer == 18 {
+	if deadTimer == 60 {
 		if gotcha {
 			sprite_index = TheScorcherSpriteDeadOnPlayer
 		}
