@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_newblock_1",
-    "path":"sprites/spr_newblock_1/spr_newblock_1.yy",
+    "name":"spr_groundblock_blank",
+    "path":"sprites/spr_groundblock_blank/spr_groundblock_blank.yy",
   },
   "spriteMaskId":null,
   "visible":true,

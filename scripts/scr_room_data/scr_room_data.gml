@@ -5257,7 +5257,7 @@ obj_room_manager.chunks =  {
     name: LockerRoom3,
    shape: [
     {
-      object: obj_groundblock_1,
+      object: obj_groundblock_blank,
       x: 0.0,
       y: 600.0,
       rotation: 0.0,
@@ -5265,7 +5265,7 @@ obj_room_manager.chunks =  {
       scaleY: 1.0,
     },
     {
-      object: obj_groundblock_1,
+      object: obj_groundblock_blank,
       x: 0.0,
       y: -700.0,
       rotation: 0.0,
@@ -5273,7 +5273,7 @@ obj_room_manager.chunks =  {
       scaleY: 10.0,
     },
     {
-      object: obj_groundblock_1,
+      object: obj_groundblock_blank,
       x: 100.0,
       y: -700.0,
       rotation: 0.0,
@@ -5281,7 +5281,7 @@ obj_room_manager.chunks =  {
       scaleY: 1.0,
     },
     {
-      object: obj_groundblock_1,
+      object: obj_groundblock_blank,
       x: 1500.0,
       y: -200.0,
       rotation: 0.0,
@@ -5289,7 +5289,7 @@ obj_room_manager.chunks =  {
       scaleY: 8.0,
     },
     {
-      object: obj_groundblock_1,
+      object: obj_groundblock_blank,
       x: 1200.0,
       y: -200.0,
       rotation: 0.0,
@@ -5297,7 +5297,7 @@ obj_room_manager.chunks =  {
       scaleY: 1.0,
     },
     {
-      object: obj_groundblock_1,
+      object: obj_groundblock_blank,
       x: 600.0,
       y: 200.0,
       rotation: 0.0,
@@ -5305,7 +5305,7 @@ obj_room_manager.chunks =  {
       scaleY: 1.0,
     },
     {
-      object: obj_groundblock_1,
+      object: obj_groundblock_blank,
       x: 800.0,
       y: -600.0,
       rotation: 0.0,
@@ -5313,7 +5313,7 @@ obj_room_manager.chunks =  {
       scaleY: 8.0,
     },
     {
-      object: obj_groundblock_1,
+      object: obj_groundblock_blank,
       x: 100.0,
       y: -200.0,
       rotation: 0.0,
@@ -5321,7 +5321,7 @@ obj_room_manager.chunks =  {
       scaleY: 1.0,
     },
     {
-      object: obj_groundblock_1,
+      object: obj_groundblock_blank,
       x: 1500.0,
       y: -600.0,
       rotation: 0.0,
