@@ -65,8 +65,8 @@ def add_rooms(out, room_keyword, room_type, is_last=False):
         for instance in instances:
             out += "    {\n"
             out += f"      object: {instance['objectId']['name']},\n"
-            out += f"      x: {instance['x']},\n"
-            out += f"      y: {instance['y']},\n"
+            out += f"      x: {round(instance['x'])},\n"
+            out += f"      y: {round(instance['y'])},\n"
             out += f"      rotation: {instance['rotation']},\n"
             out += f"      scaleX: {instance['scaleX']},\n"
             out += f"      scaleY: {instance['scaleY']},\n"

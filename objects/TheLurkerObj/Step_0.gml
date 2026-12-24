@@ -25,7 +25,7 @@ if obj_player.is_in_locker {
 	moveDir *= 2
 }
 
-x += moveDir * 20
+x += moveDir * 16
 y = obj_player.y * 0.1 + y * 0.9
 
 obj_darkness.x = x

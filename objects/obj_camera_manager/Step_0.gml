@@ -1,5 +1,5 @@
 var cam = view_camera[0];
-var camera_speed = 0.1
+var camera_speed = 0.125
 var cur_x = camera_get_view_x(cam);
 var cur_y = camera_get_view_y(cam);
 
