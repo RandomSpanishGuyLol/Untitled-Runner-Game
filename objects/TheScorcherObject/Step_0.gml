@@ -9,6 +9,7 @@ if gotcha {
 
 if dead {
 	if deadTimer == 60 {
+		image_index = 0
 		if gotcha {
 			sprite_index = TheScorcherSpriteDeadOnPlayer
 		}
@@ -109,8 +110,8 @@ if !gotcha {
 
 	y += yspd
 
-	// If the player falls off the bottom, jump back to the start (for testing)
-	if (y > 5000) { //2000) {
+	// If the entity falls off the bottom, jump back to the start (for testing)
+	if (y > 20000) { //2000) {
 	    instance_destroy()
 	}
 
