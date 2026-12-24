@@ -155,10 +155,6 @@
             "path": "rooms/NormalRoom16/NormalRoom16.yy"
         },
         {
-            "name": "inst_5878401B1_1_2",
-            "path": "rooms/NormalRoom16/NormalRoom16.yy"
-        },
-        {
             "name": "inst_5C6EE0C1_1_2",
             "path": "rooms/NormalRoom16/NormalRoom16.yy"
         },
@@ -440,10 +436,6 @@
         },
         {
             "name": "inst_47C48056",
-            "path": "rooms/NormalRoom16/NormalRoom16.yy"
-        },
-        {
-            "name": "inst_45126BB0",
             "path": "rooms/NormalRoom16/NormalRoom16.yy"
         },
         {
@@ -1497,33 +1489,6 @@
                     "scaleY": 3.0,
                     "x": 1300.0,
                     "y": -300.0
-                },
-                {
-                    "$GMRInstance": "v4",
-                    "%Name": "inst_5878401B1_1_2",
-                    "colour": 4294967295,
-                    "frozen": false,
-                    "hasCreationCode": false,
-                    "ignore": false,
-                    "imageIndex": 0,
-                    "imageSpeed": 1.0,
-                    "inheritCode": false,
-                    "inheritedItemId": null,
-                    "inheritItemSettings": false,
-                    "isDnd": false,
-                    "name": "inst_5878401B1_1_2",
-                    "objectId": {
-                        "name": "obj_enemy_marker",
-                        "path": "objects/obj_enemy_marker/obj_enemy_marker.yy"
-                    },
-                    "properties": [],
-                    "resourceType": "GMRInstance",
-                    "resourceVersion": "2.0",
-                    "rotation": 0.0,
-                    "scaleX": 1.0,
-                    "scaleY": 1.0,
-                    "x": 1200.0,
-                    "y": 600.0
                 },
                 {
                     "$GMRInstance": "v4",
@@ -3441,33 +3406,6 @@
                     "scaleY": 1.0,
                     "x": 1300.0,
                     "y": 700.0
-                },
-                {
-                    "$GMRInstance": "v4",
-                    "%Name": "inst_45126BB0",
-                    "colour": 4294967295,
-                    "frozen": false,
-                    "hasCreationCode": false,
-                    "ignore": false,
-                    "imageIndex": 0,
-                    "imageSpeed": 1.0,
-                    "inheritCode": false,
-                    "inheritedItemId": null,
-                    "inheritItemSettings": false,
-                    "isDnd": false,
-                    "name": "inst_45126BB0",
-                    "objectId": {
-                        "name": "obj_enemy_marker",
-                        "path": "objects/obj_enemy_marker/obj_enemy_marker.yy"
-                    },
-                    "properties": [],
-                    "resourceType": "GMRInstance",
-                    "resourceVersion": "2.0",
-                    "rotation": 0.0,
-                    "scaleX": 1.0,
-                    "scaleY": 1.0,
-                    "x": 1300.0,
-                    "y": 600.0
                 },
                 {
                     "$GMRInstance": "v4",
