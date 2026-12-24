@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"spr_gamecredits",
   "bboxMode":0,
-  "bbox_bottom":383,
+  "bbox_bottom":382,
   "bbox_left":219,
   "bbox_right":1009,
   "bbox_top":108,

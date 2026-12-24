@@ -1692,7 +1692,7 @@ obj_room_manager.chunks =  {
    },
 
   {
-    name: NormalRoom4,
+    name: NormalRoom7,
    shape: [
     {
       object: obj_block2,
