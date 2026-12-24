@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_newslope1",
-    "path":"sprites/spr_newslope1/spr_newslope1.yy",
+    "name":"spr_groundslope_1",
+    "path":"sprites/spr_groundslope_1/spr_groundslope_1.yy",
   },
   "spriteMaskId":null,
   "visible":true,
