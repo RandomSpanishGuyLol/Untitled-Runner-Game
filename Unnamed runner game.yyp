@@ -113,6 +113,7 @@
     {"id":{"name":"LockerRoom2","path":"rooms/LockerRoom2/LockerRoom2.yy",},},
     {"id":{"name":"LockerRoom4","path":"rooms/LockerRoom4/LockerRoom4.yy",},},
     {"id":{"name":"LockerRoom5","path":"rooms/LockerRoom5/LockerRoom5.yy",},},
+    {"id":{"name":"LockerRoom6","path":"rooms/LockerRoom6/LockerRoom6.yy",},},
     {"id":{"name":"NormalRoom1","path":"rooms/NormalRoom1/NormalRoom1.yy",},},
     {"id":{"name":"NormalRoom10","path":"rooms/NormalRoom10/NormalRoom10.yy",},},
     {"id":{"name":"NormalRoom11","path":"rooms/NormalRoom11/NormalRoom11.yy",},},
@@ -260,6 +261,7 @@
     {"roomId":{"name":"NormalRoom14","path":"rooms/NormalRoom14/NormalRoom14.yy",},},
     {"roomId":{"name":"NormalRoom15","path":"rooms/NormalRoom15/NormalRoom15.yy",},},
     {"roomId":{"name":"NormalRoom16","path":"rooms/NormalRoom16/NormalRoom16.yy",},},
+    {"roomId":{"name":"LockerRoom6","path":"rooms/LockerRoom6/LockerRoom6.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
