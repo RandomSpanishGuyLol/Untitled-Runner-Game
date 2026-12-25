@@ -293,6 +293,62 @@
         {
             "name": "inst_73673E3D",
             "path": "rooms/NormalRoom2/NormalRoom2.yy"
+        },
+        {
+            "name": "inst_1FDA5AA1",
+            "path": "rooms/NormalRoom2/NormalRoom2.yy"
+        },
+        {
+            "name": "inst_2B0099DF",
+            "path": "rooms/NormalRoom2/NormalRoom2.yy"
+        },
+        {
+            "name": "inst_586F5C93",
+            "path": "rooms/NormalRoom2/NormalRoom2.yy"
+        },
+        {
+            "name": "inst_363CCDA5",
+            "path": "rooms/NormalRoom2/NormalRoom2.yy"
+        },
+        {
+            "name": "inst_1806E4DC",
+            "path": "rooms/NormalRoom2/NormalRoom2.yy"
+        },
+        {
+            "name": "inst_437FA80F",
+            "path": "rooms/NormalRoom2/NormalRoom2.yy"
+        },
+        {
+            "name": "inst_3F48D3E9",
+            "path": "rooms/NormalRoom2/NormalRoom2.yy"
+        },
+        {
+            "name": "inst_DFA00FD",
+            "path": "rooms/NormalRoom2/NormalRoom2.yy"
+        },
+        {
+            "name": "inst_3D60AB83",
+            "path": "rooms/NormalRoom2/NormalRoom2.yy"
+        },
+        {
+            "name": "inst_472BA53D",
+            "path": "rooms/NormalRoom2/NormalRoom2.yy"
+        },
+        {
+            "name": "inst_7A266723",
+            "path": "rooms/NormalRoom2/NormalRoom2.yy"
+        },
+        {
+            "name": "inst_7AAB416B",
+            "path": "rooms/NormalRoom2/NormalRoom2.yy"
+        },
+        {
+            "name": "inst_29435F77",
+            "path": "rooms/NormalRoom2/NormalRoom2.yy"
+        },
+        {
+            "name": "inst_4FEA3CD5",
+            "path": "rooms/NormalRoom2/NormalRoom2.yy"
         }
     ],
     "isDnd": false,
@@ -2254,6 +2310,384 @@
                     "scaleY": 1.0,
                     "x": 0.0,
                     "y": 500.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_1FDA5AA1",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_1FDA5AA1",
+                    "objectId": {
+                        "name": "obj_block2",
+                        "path": "objects/obj_block2/obj_block2.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 0.0,
+                    "y": 1000.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_2B0099DF",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_2B0099DF",
+                    "objectId": {
+                        "name": "obj_block2",
+                        "path": "objects/obj_block2/obj_block2.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 100.0,
+                    "y": 1000.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_586F5C93",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_586F5C93",
+                    "objectId": {
+                        "name": "obj_block2",
+                        "path": "objects/obj_block2/obj_block2.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 200.0,
+                    "y": 1000.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_363CCDA5",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_363CCDA5",
+                    "objectId": {
+                        "name": "obj_block2",
+                        "path": "objects/obj_block2/obj_block2.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 300.0,
+                    "y": 1000.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_1806E4DC",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_1806E4DC",
+                    "objectId": {
+                        "name": "obj_block2",
+                        "path": "objects/obj_block2/obj_block2.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 400.0,
+                    "y": 1000.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_437FA80F",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_437FA80F",
+                    "objectId": {
+                        "name": "obj_block2",
+                        "path": "objects/obj_block2/obj_block2.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 500.0,
+                    "y": 1000.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_3F48D3E9",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_3F48D3E9",
+                    "objectId": {
+                        "name": "obj_block2",
+                        "path": "objects/obj_block2/obj_block2.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 1100.0,
+                    "y": 1000.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_DFA00FD",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_DFA00FD",
+                    "objectId": {
+                        "name": "obj_block2",
+                        "path": "objects/obj_block2/obj_block2.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 1000.0,
+                    "y": 1000.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_3D60AB83",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_3D60AB83",
+                    "objectId": {
+                        "name": "obj_block2",
+                        "path": "objects/obj_block2/obj_block2.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 900.0,
+                    "y": 1000.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_472BA53D",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_472BA53D",
+                    "objectId": {
+                        "name": "obj_block2",
+                        "path": "objects/obj_block2/obj_block2.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 800.0,
+                    "y": 1000.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_7A266723",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_7A266723",
+                    "objectId": {
+                        "name": "obj_block2",
+                        "path": "objects/obj_block2/obj_block2.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 700.0,
+                    "y": 1000.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_7AAB416B",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_7AAB416B",
+                    "objectId": {
+                        "name": "obj_block2",
+                        "path": "objects/obj_block2/obj_block2.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 600.0,
+                    "y": 1000.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_29435F77",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_29435F77",
+                    "objectId": {
+                        "name": "obj_block2",
+                        "path": "objects/obj_block2/obj_block2.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 1200.0,
+                    "y": 1000.0
+                },
+                {
+                    "$GMRInstance": "v4",
+                    "%Name": "inst_4FEA3CD5",
+                    "colour": 4294967295,
+                    "frozen": false,
+                    "hasCreationCode": false,
+                    "ignore": false,
+                    "imageIndex": 0,
+                    "imageSpeed": 1.0,
+                    "inheritCode": false,
+                    "inheritedItemId": null,
+                    "inheritItemSettings": false,
+                    "isDnd": false,
+                    "name": "inst_4FEA3CD5",
+                    "objectId": {
+                        "name": "obj_block2",
+                        "path": "objects/obj_block2/obj_block2.yy"
+                    },
+                    "properties": [],
+                    "resourceType": "GMRInstance",
+                    "resourceVersion": "2.0",
+                    "rotation": 0.0,
+                    "scaleX": 1.0,
+                    "scaleY": 1.0,
+                    "x": 1300.0,
+                    "y": 1000.0
                 }
             ],
             "layers": [],
